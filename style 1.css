@@ -1,0 +1,129 @@
+body {
+    background-color: Thistle;
+    h1 {
+        color: Plum;
+        text-align: center;
+        font-family: verdana;
+        font-size: 50px;
+    }
+    img {
+        height: 90px;
+    }
+    p {
+        text-align: center;
+    }
+    .testbtn {
+        background-color: skyblue;
+        color: black;
+        font-size: 15px;
+        padding: 12px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .testbtn:hover {
+        background-color: white;
+    }
+	img {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+}
+
+body {
+    background-color: Thistle;
+}
+
+h1 {
+    color: DarkSlateBlue;
+    text-align: center;
+    font-size: 50px;
+}
+
+img {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+}
+
+.box {
+    background-color: Lavender;
+    padding: 20px;
+    margin: 20px auto;
+    width: 70%;
+    border-radius: 10px;
+    border: 2px solid Plum;
+}
+
+h2 {
+    color: DarkSlateBlue;
+    text-align: center;
+}
+
+p {
+    color: black;
+    text-align: center;
+}
+
+.navbar {
+    background-color: DarkSlateBlue;
+    padding: 15px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    display: inline-block;
+}
+
+.navbar a:hover {
+    background-color: Plum;
+    color: black;
+    border-radius: 10px;
+    transform: scale(1.1);
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    align-items: center;
+    justify-content: center;
+}
+
+.popup-content {
+    background-color: Lavender;
+    color: DarkSlateBlue;
+    width: 350px;
+    max-width: 85%;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.close {
+    float: right;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+}
+   
+
+  
+   
+
+  

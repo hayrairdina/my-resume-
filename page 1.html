@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>RESUME HAYRA </title>
+<link rel="stylesheet" href="style 1.css">
+</head>
+
+
+<body>
+<nav class="navbar">
+    <a href="#" onclick="showPopup('biodataPopup'); return false;">BIODATA</a>
+    <a href="#" onclick="showPopup('aboutPopup'); return false;">ABOUT ME</a>
+    <a href="#" onclick="showPopup('educationPopup'); return false;">EDUCATION</a>
+    <a href="#" onclick="showPopup('skillsPopup'); return false;">SKILLS</a>
+    <a href="#" onclick="showPopup('contactPopup'); return false;">CONTACT</a>
+</nav>
+<h1> RESUME</h1>
+<img src="hayra.jpg" alt="My Picture">
+<h2 id="demo"></h2>
+<div class="box">
+<h2>CURRENT LOCAL TIME</h2>
+</div>
+<div id="biodataPopup" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup('biodataPopup')">&times;</span>
+		<div class="box">
+<h2 id="biodata">MY BIODATA</h2>
+<p>NAME : NUR HAYRA IRDINA BINTI MAMAT ZULI</p>
+<p>AGE : 18 YEARS </p>
+<p> BIRTHDAY : 23 SEPTEMBER 2008 </p>
+<p>HOBBBY : READING A BOOK,WATCHING THE MOTIVATED PODCAST AND BUILD LEGO</p>
+  </div>
+</div>
+</div>
+
+<div id="aboutPopup" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup('aboutPopup')">&times;</span>
+		<div class="box">
+<h2 id="about">ABOUT ME</h2>
+<p>I ENJOY LEARNING NEW THINGS AND EXPLORING TECHNOLOGY </p>
+   </div>
+   </div>
+</div>
+
+<div id="educationPopup" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup('educationPopup')">&times;</span>
+		<div class="box">
+<h2 id="education">EDUCATION</h2>
+<p>CURRENTLY STUDYING DIPLOMA IN INFORMATION TECHNOLOGY AT POLITEKNIK METRO KUALA LUMPUR</p>
+  </div>
+  </div>
+</div>
+
+
+<div id="skillsPopup" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup('skillsPopup')">&times;</span>
+		<div class="box">
+        <h2>MY SKILLS</h2>
+        <p>BASIC HTML</p>
+        <p>MICROSOFT WORD</p>
+        <p>BASIC C++</p>
+        <p>BASIC CSS</p>
+        <p>BASIC JAVASCRIPT</p>
+		  </div>
+    </div>
+</div>
+
+
+<div id="contactPopup" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup('contactPopup')">&times;</span>
+<h2 id="contact">CONTACT</h2>
+<p>YOU CAN CONTACT NOW</p>
+<p>+6012345550</p>
+  </div>
+</div>
+
+<p>
+<button class="testbtn"><a href="file:///C:/Users/hayra/OneDrive/Desktop/File%20Hayra%202/index.html">back to homepage
+
+<script>
+setInterval(showTime, 1000);
+
+function showTime() {
+    const date = new Date();
+    myDisplayer(date.toLocaleTimeString());
+}
+
+function myDisplayer(text) {
+    let demo = document.getElementById("demo");
+    demo.innerHTML = text;
+}
+
+function showPopup(id) {
+    document.getElementById("biodataPopup").style.display = "none";
+    document.getElementById("aboutPopup").style.display = "none";
+    document.getElementById("educationPopup").style.display = "none";
+    document.getElementById("skillsPopup").style.display = "none";
+    document.getElementById("contactPopup").style.display = "none";
+
+    document.getElementById(id).style.display = "flex";
+}
+
+function closePopup(id) {
+    document.getElementById(id).style.display = "none";
+}
+</script>
+</p>
+</body>
+</html>
+
